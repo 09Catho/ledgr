@@ -1,0 +1,5 @@
+io/ledgr/integration/LedgrIntegrationTest.class
+io/ledgr/AbstractIntegrationTest.class
+io/ledgr/transaction/TransactionServiceTest.class
+io/ledgr/balance/BalanceServiceTest.class
+io/ledgr/account/AccountServiceTest.class

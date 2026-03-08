@@ -1,0 +1,5 @@
+/app/src/test/java/io/ledgr/AbstractIntegrationTest.java
+/app/src/test/java/io/ledgr/account/AccountServiceTest.java
+/app/src/test/java/io/ledgr/balance/BalanceServiceTest.java
+/app/src/test/java/io/ledgr/integration/LedgrIntegrationTest.java
+/app/src/test/java/io/ledgr/transaction/TransactionServiceTest.java
